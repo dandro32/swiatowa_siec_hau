@@ -12,10 +12,15 @@ import { Poogle } from './apps/poogle/Poogle.jsx';
 import { PiesTajm } from './apps/piestajm/PiesTajm.jsx';
 import { MitchHalcz } from './apps/mitch-halcz/MitchHalcz.jsx';
 import { EarInTheDog } from './apps/ear-in-the-dog/EarInTheDog.jsx';
+import { MopsMaps } from './apps/mops-maps/MopsMaps.jsx';
+import { LapkoFoto } from './apps/lapko-foto/LapkoFoto.jsx';
+import { MalaLapka } from './apps/mala-lapka/MalaLapka.jsx';
+import { Chmurka } from './apps/chmurka/Chmurka.jsx';
 
 const APPS = {
   'psie-semes': PsieSemes, poogle: Poogle, piestajm: PiesTajm,
   'mitch-halcz': MitchHalcz, 'ear-in-the-dog': EarInTheDog,
+  'mops-maps': MopsMaps, 'lapko-foto': LapkoFoto, 'mala-lapka': MalaLapka, chmurka: Chmurka,
 };
 
 function Page({ path, query }) {

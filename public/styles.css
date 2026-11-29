@@ -242,6 +242,100 @@ textarea.input { resize: vertical; }
 .mp-sliders { grid-column: 1 / -1; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
 .mp-sliders label { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 150px; } .mp-sliders input { flex: 1; accent-color: var(--brown-d); height: 28px; }
 
+/* ---- Mops Maps ---- */
+.mops { display: grid; gap: 12px; }
+.mops-logo { display: flex; align-items: center; gap: 6px; }
+.mops-layout { display: grid; gap: 16px; }
+.map-box { position: relative; border: var(--line); border-radius: var(--r); box-shadow: var(--shadow); overflow: hidden; background: #fff; }
+.map-svg { display: block; width: 100%; height: auto; }
+.map-label { font-family: var(--font-h); font-weight: 800; font-size: 15px; fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.map-compass { position: absolute; top: 8px; right: 8px; padding: 4px 8px; background: #fff; border: 3px solid var(--ink); border-radius: 12px; font-family: var(--font-h); font-weight: 800; text-align: center; line-height: 1.1; }
+.pin { cursor: pointer; transition: transform .15s; }
+.pin:hover path, .pin:focus path { fill: #ffe9a8; }
+.pin:focus { outline: none; } .pin:focus-visible path { stroke: var(--sky); stroke-width: 5; }
+.map-route { animation: march 1s linear infinite; }
+.me-pulse { animation: pulse 1.4s infinite; transform-box: fill-box; transform-origin: center; }
+.place-head { display: flex; align-items: center; gap: 10px; } .place-head h3 { margin: 0; } .place-head small { color: #6b5646; }
+.place-ico { font-size: 2.2rem; display: inline-flex; }
+.hydrant-ico { flex: none; vertical-align: middle; }
+.bones { font-size: 1.2rem; letter-spacing: 2px; } .bones-off { opacity: .25; filter: grayscale(1); }
+.place-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.route-info { display: block; }
+.place-list { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 6px; max-height: 420px; overflow: auto; }
+.place-sub { display: block; font-weight: 600; color: #6b5646; font-size: .8rem; }
+
+/* ---- Łapko-Foto ---- */
+.lapko { display: grid; gap: 16px; }
+.lapko-main { display: grid; gap: 10px; align-content: start; }
+.pic { position: relative; width: 100%; aspect-ratio: 1; overflow: hidden; background: #ffe9c7; }
+.pic img, .pic .scene { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pic-sticker { position: absolute; right: 6%; top: 4%; font-size: 2.4em; transform: rotate(12deg); filter: drop-shadow(2px 2px 0 #fff); }
+.hero-photo { margin: 0; background: #fff; border: var(--line); border-radius: var(--r); box-shadow: var(--shadow); overflow: hidden; }
+.hero-photo .pic { aspect-ratio: 4 / 3; font-size: 1.6rem; border-bottom: var(--line); }
+.hero-photo figcaption { display: flex; align-items: center; gap: 10px; padding: 8px 12px; }
+.hero-photo figcaption small { display: block; color: #6b5646; }
+.round-actions { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 8px; padding: 10px; background: var(--paper); border: var(--line); border-radius: var(--r); }
+.round { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; width: 56px; height: 56px; background: #fff; border: var(--line); border-radius: 50%; box-shadow: 2px 3px 0 var(--ink); font-size: 1.5rem; line-height: 1; }
+.round small { font-size: .65rem; font-weight: 800; margin-top: 2px; }
+.round.on { background: var(--app); } .round:active { transform: translate(2px, 3px); box-shadow: none; }
+.photo-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.photo-tile { display: block; width: 100%; padding: 0; border: var(--line); border-radius: 14px; overflow: hidden; background: none; font-size: .7rem; }
+.photo-tile.on { outline: 4px solid var(--sun); outline-offset: 1px; }
+.add-preview { width: 200px; margin: 10px auto; border: var(--line); border-radius: 14px; overflow: hidden; font-size: 1.2rem; }
+.chip.on { background: var(--sun); }
+
+/* ---- Mała Łapka ---- */
+.school { display: grid; gap: 14px; }
+.school-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+.report-card { display: flex; align-items: center; gap: 10px; padding: 6px 14px; background: #fff; border: var(--line); border-radius: var(--r); box-shadow: 2px 3px 0 var(--ink); line-height: 1.2; }
+.report-card small { display: block; color: #6b5646; font-weight: 700; } .report-card strong { display: block; font-family: var(--font-h); font-size: 1.15rem; }
+.report-ico { font-size: 2rem; }
+.teacher { display: flex; align-items: flex-end; gap: 6px; } .teacher .bubble { margin-bottom: 30px; font-weight: 700; }
+.lesson-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.lesson-card { display: grid; gap: 4px; text-align: left; font-size: 1rem; } .lesson-card strong { font-family: var(--font-h); font-size: 1.5rem; }
+.lesson-card:hover { background: var(--app); } .lesson-card:active { transform: translate(3px, 4px); box-shadow: none; }
+.school-board { background: var(--paper) radial-gradient(rgba(107,203,119,.25) 1.5px, transparent 1.6px) 0 0 / 22px 22px; }
+.lesson { display: grid; gap: 12px; justify-items: center; text-align: center; }
+.abc-card { display: grid; grid-template-columns: 1fr 1fr; width: 100%; max-width: 520px; border: var(--line); border-radius: var(--r); background: #fff; overflow: hidden; }
+.abc-letter { display: grid; place-items: center; font-family: var(--font-h); font-weight: 800; font-size: 6rem; line-height: 1; border-right: var(--line); padding: 10px; }
+.abc-letter span { font-size: 3rem; color: var(--brown-d); }
+.abc-pic { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 10px; }
+.abc-emoji { font-size: 4.5rem; }
+.word { font-family: var(--font-h); font-weight: 800; font-size: 1.6rem; letter-spacing: .08em; text-transform: uppercase; }
+.word mark { background: var(--sun); border-radius: 6px; padding: 0 3px; }
+.abc-joke { max-width: 520px; font-weight: 700; }
+.eq { font-family: var(--font-h); font-weight: 800; font-size: 3.4rem; margin: 0; } .eq .q { color: #e85d4a; }
+.task-q { font-family: var(--font-h); font-weight: 800; font-size: 1.6rem; margin: 0; }
+.balls { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 300px; margin: 8px auto; }
+.answers { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; }
+.czy { font-family: var(--font-h); font-weight: 800; color: #6b5646; }
+.answer { width: 84px; height: 84px; font-family: var(--font-h); font-weight: 800; font-size: 2.4rem; background: #fff; border: var(--line); border-radius: 22px 26px 20px 28px; box-shadow: var(--shadow); }
+.answer:active { transform: translate(3px, 4px); box-shadow: none; }
+.answer.good { background: var(--grass); } .answer.bad { background: #ffd1d1; opacity: .6; text-decoration: line-through; }
+.verdict.ok { background: #d9f7d6; } .verdict.no { background: #ffe4e0; }
+
+/* ---- Chmurka ---- */
+.chmurka { display: grid; gap: 16px; }
+.weather-card { background: linear-gradient(#e6f6ff, #fffdf6); border: var(--line); border-radius: var(--r); box-shadow: var(--shadow); padding: 16px; }
+.weather-card select.input { max-width: 320px; }
+.now { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 10px; }
+.now-temp { font-family: var(--font-h); font-weight: 800; font-size: 6rem; line-height: 1; }
+.now-temp sup { font-size: 2rem; vertical-align: top; position: relative; top: .7rem; }
+.now-desc { text-align: center; margin: 0; font-size: 1.2rem; }
+.now-date { text-align: center; margin: 4px 0 10px; padding-bottom: 8px; font-family: var(--font-h); font-weight: 800; font-size: 1.4rem; letter-spacing: .06em; text-transform: uppercase; border-bottom: var(--line); }
+.hours { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.hours li { display: flex; flex-direction: column; align-items: center; padding: 6px 2px; }
+.hour { font-family: var(--font-h); font-weight: 800; font-size: 1.15rem; } .ht { font-weight: 800; }
+.weather-advice { margin-top: 10px; padding-top: 10px; border-top: var(--line); display: grid; gap: 10px; }
+.meter { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px; font-weight: 700; font-size: .95rem; }
+.meter-bar { height: 18px; background: #fff; border: 3px solid var(--ink); border-radius: 999px; overflow: hidden; }
+.meter-bar span { display: block; height: 100%; background: var(--sky); }
+.days { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 4px; }
+.days li { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 10px; padding: 4px 8px; background: #fff; border: 3px solid var(--ink); border-radius: 16px; }
+.day-name { font-family: var(--font-h); font-weight: 800; } .day-name small { display: block; font-family: var(--font); color: #6b5646; font-weight: 600; }
+
+@keyframes march { to { stroke-dashoffset: -24; } }
+
 /* ---- animacje ---- */
 @keyframes wag { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-14deg); } 75% { transform: rotate(14deg); } }
 @keyframes tail { 0%,100% { transform: rotate(-6deg); } 50% { transform: rotate(10deg); } }
@@ -258,6 +352,9 @@ textarea.input { resize: vertical; }
   .result { grid-template-columns: 1fr 1.2fr; align-items: start; }
   .brand-name { font-size: 1.4rem; }
   .poogle-logo { font-size: 4rem; }
+  .photo-grid { grid-template-columns: repeat(4, 1fr); }
+  .hours { grid-template-columns: repeat(6, 1fr); }
+  .round { width: 64px; height: 64px; }
 }
 /* ---- desktop ---- */
 @media (min-width: 1025px) {
@@ -267,6 +364,10 @@ textarea.input { resize: vertical; }
   .semes { grid-template-columns: 1.1fr 1fr; align-items: start; }
   .piestajm { grid-template-columns: 300px 1fr; align-items: start; }
   .ear-layout { grid-template-columns: 260px 1fr; align-items: start; }
+  .mops-layout { grid-template-columns: 1.4fr 1fr; align-items: start; }
+  .lapko { grid-template-columns: 1.1fr 1fr; align-items: start; }
+  .chmurka { grid-template-columns: 1.3fr 1fr; align-items: start; }
+  .photo-grid { grid-template-columns: repeat(3, 1fr); }
   .mini-player { grid-template-columns: 56px 220px auto 1fr; }
   .mp-sliders { grid-column: auto; }
 }
